@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="WinMac Dock" width="128">
+  <img src="[assets/logo.svg](https://raw.githubusercontent.com/Asteski/WinMac-Dock/82a3a1aa777d9da45cf0ae2c6bb2321fa225f326/assets/logo.svg)" alt="WinMac Dock" width="128">
 </p>
 
 <h1 align="center">

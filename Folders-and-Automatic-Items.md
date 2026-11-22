@@ -1,5 +1,3 @@
-# Folders and automatic items
-
 ## Folder views
 
 Pin a folder, open its Properties, and choose **Show content as**. Folder settings are also available through **Dock items > Folders**.

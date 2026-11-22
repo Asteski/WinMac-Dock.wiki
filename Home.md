@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <span>WinMac Dock wiki</span>
+  <span>WinMac Dock</span>
 </h1>
 
 ## Start here

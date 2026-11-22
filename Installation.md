@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 WinMac Dock requires **Windows 11 build 22621 or newer**.

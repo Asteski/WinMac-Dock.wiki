@@ -1,5 +1,3 @@
-# Settings reference
-
 Use **Ctrl+F** in Settings to find a label. The navigation pane can collapse at narrower window widths. Most changes preview immediately; Apply saves them, OK saves and closes, and Cancel restores the last applied preferences.
 
 Defaults below refer to a fresh 1.0.0 configuration. Existing saved values are retained. A control's enabled state can depend on another option.

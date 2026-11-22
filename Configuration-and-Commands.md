@@ -1,5 +1,3 @@
-# Configuration and commands
-
 ## Application commands
 
 Run a command against the installed executable. Quote the full path when it contains spaces.

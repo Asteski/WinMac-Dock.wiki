@@ -1,5 +1,3 @@
-# Placement and displays
-
 ## Choose a screen edge
 
 In **Positioning**, choose Top, Left, Bottom, or Right. Horizontal docks align Left, Center, or Right; vertical docks align Top, Center, or Bottom.

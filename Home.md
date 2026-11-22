@@ -6,8 +6,6 @@
   <span>WinMac Dock</span>
 </h1>
 
-## Start here
-
 1. [Install WinMac Dock](https://github.com/Asteski/WinMac-Dock/wiki/Installation) for x64 or ARM64.
 2. Follow [Getting started](https://github.com/Asteski/WinMac-Dock/wiki/Getting-Started) to pin items, choose a display, and set visibility.
 3. Use the [Settings reference](https://github.com/Asteski/WinMac-Dock/wiki/Settings-Reference) when you need a particular control.

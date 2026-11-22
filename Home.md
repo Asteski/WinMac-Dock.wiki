@@ -6,8 +6,6 @@
   <span>WinMac Dock wiki</span>
 </h1>
 
-This guide covers **version 1.0.0**. Older releases can have different settings and behavior.
-
 ## Start here
 
 1. [Install WinMac Dock](https://github.com/Asteski/WinMac-Dock/wiki/Installation) for x64 or ARM64.
@@ -35,3 +33,5 @@ This guide covers **version 1.0.0**. Older releases can have different settings 
 Download published packages from [Releases](https://github.com/Asteski/WinMac-Dock/releases). Report reproducible problems through [Issues](https://github.com/Asteski/WinMac-Dock/issues).
 
 Windhawk is optional for normal Dock use. Showing the Dock inside Task View requires the separate Task View Bridge mod.
+
+This guide covers **version 1.0.0**. Older releases can have different settings and behavior.

@@ -1,5 +1,3 @@
-# Building from source
-
 These instructions describe the 1.0.0 source tree. Use the source revision matching the release you intend to build. A prebuilt release ZIP is not a source checkout.
 
 ## Prerequisites

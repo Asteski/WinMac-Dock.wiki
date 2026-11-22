@@ -1,5 +1,3 @@
-# Dock items
-
 ## Pin and arrange items
 
 Drag an application, shortcut, file, or folder from Explorer onto the Dock, or use **Add new item** in the Dock's context menu. Drag pinned items along the Dock to change their order.

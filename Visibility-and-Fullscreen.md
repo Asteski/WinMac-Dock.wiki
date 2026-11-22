@@ -1,5 +1,3 @@
-# Visibility and fullscreen applications
-
 ## Choose a visibility mode
 
 Set **Dock visibility** under Visibility. The mode is saved per display.

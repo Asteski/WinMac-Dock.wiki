@@ -1,5 +1,3 @@
-# Keyboard and mouse
-
 ## Activation and Settings
 
 | Action | Shortcut or interaction |

@@ -1,5 +1,3 @@
-# Windows and thumbnails
-
 ## Pinned launchers and running windows
 
 Pinned applications remain available when closed. Unpinned window items appear while their windows qualify for the Dock's running-window list.

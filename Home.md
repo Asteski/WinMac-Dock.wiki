@@ -5,6 +5,10 @@
 <h1 align="center">
   <span>WinMac Dock</span>
 </h1>
+</h1>
+<h3 align="center">
+  <span align="center">WinUI3 dock for Windows that looks and feels native.</span>
+</h3>
 
 ## Guides
 

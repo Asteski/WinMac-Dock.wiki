@@ -1,5 +1,3 @@
-# Appearance and effects
-
 ## Theme and background
 
 In **Appearance**, select **Windows default**, **Light**, or **Dark**. Windows default follows the system theme.

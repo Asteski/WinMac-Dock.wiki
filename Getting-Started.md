@@ -1,5 +1,3 @@
-# Getting started
-
 ## Open Settings
 
 Right-click the Dock background and choose **Dock settings**, use the tray icon menu, or launch `WinMac.Dock.exe` again. A second launch opens Settings or brings its existing window forward.

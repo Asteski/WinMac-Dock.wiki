@@ -1,4 +1,4 @@
-**WinMac Dock 1.0.0**
+**WinMac Dock**
 
 - [Home](https://github.com/Asteski/WinMac-Dock/wiki/Home)
 - [Installation](https://github.com/Asteski/WinMac-Dock/wiki/Installation)

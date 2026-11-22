@@ -1,5 +1,3 @@
-# Modules and application integrations
-
 **Settings > Dock items** separates Modules, Folders, and Applications. Supported system components have dedicated settings, and Applications separates **Installed apps** from **System components**.
 
 ## Start menu, Search, and Task View

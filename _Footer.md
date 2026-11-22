@@ -1,1 +1,1 @@
-WinMac Dock 1.0.0 · [Wiki home](https://github.com/Asteski/WinMac-Dock/wiki/Home) · [Source](https://github.com/Asteski/WinMac-Dock) · [Downloads](https://github.com/Asteski/WinMac-Dock/releases) · [Report a problem](https://github.com/Asteski/WinMac-Dock/issues)
+WinMac Dock · [Wiki home](https://github.com/Asteski/WinMac-Dock/wiki/Home) · [Source](https://github.com/Asteski/WinMac-Dock) · [Downloads](https://github.com/Asteski/WinMac-Dock/releases) · [Report a problem](https://github.com/Asteski/WinMac-Dock/issues)

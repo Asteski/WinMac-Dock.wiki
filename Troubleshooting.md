@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## The Dock does not appear
 
 Try the activation shortcut, **Ctrl+Alt+D** by default, or the tray's show command. You can also run the executable with `--show`.

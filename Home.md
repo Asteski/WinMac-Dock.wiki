@@ -2,13 +2,11 @@
   <img src="https://raw.githubusercontent.com/Asteski/WinMac-Dock/82a3a1aa777d9da45cf0ae2c6bb2321fa225f326/assets/logo.svg" alt="WinMac Dock" width="128">
 </p>
 
-<h1 align="center">
-  <span>WinMac Dock</span>
-</h1>
-</h1>
 <h3 align="center">
-  <span align="center">WinUI3 dock for Windows that looks and feels native.</span>
+  <span align="center">WinMac Dock · Wiki Home Page</span>
 </h3>
+
+---
 
 ## Guides
 

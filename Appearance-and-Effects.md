@@ -40,8 +40,12 @@ Automatic **Default** indicators retain a fixed length. Automatic pill indicator
 
 **Enable magnification** is saved per display. **Hover magnification** controls enlargement; **Magnification span** controls how many nearby items are affected. At 100%, icons can grow to twice their base size when space permits.
 
-Under **Advanced > Motion**, adjust hover transition, Dock animation, click pulse, and launch/attention bounce duration. **Follow Windows animation settings** respects the system preference. **Disable animations** also disables magnification.
+Use **Effects > Motion** for hover, click, and launch/attention animation controls. Under **Effects > Motion**, **Animations** offers **Windows default**, **Enabled**, and **Disabled**. Windows default follows the system animation preference; Enabled allows Dock animations independently of it. Disabled also disables magnification.
 
-**Effects** contains startup reveal, app attention, and folder-flyout animation controls. Startup reveal is enabled by default; the optional Grid/List closing animation is off by default. Attention can use Blink or Bounce, or be disabled separately.
+**Effects** contains startup reveal, app attention, and folder-flyout animation controls. Startup reveal is enabled by default; the optional Grid/List closing animation is off by default. Attention can use Bounce, Blink, or Pulse, or be disabled separately. Attention animations are enabled with Bounce by default. Folder opening and stack animations have their own controls.
 
 Tray artwork is configured in **General**, with Default, Monochrome, and Accent colour styles.
+
+## Shadows
+
+Dock and flyout shadows can be controlled independently under **Advanced > Shadows**. Both are enabled by default.

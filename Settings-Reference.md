@@ -1,6 +1,6 @@
 Use **Ctrl+F** in Settings to find a label. The navigation pane can collapse at narrower window widths. Most changes preview immediately; Apply saves them, OK saves and closes, and Cancel restores the last applied preferences.
 
-Defaults below refer to a fresh 1.0.0 configuration. Existing saved values are retained. A control's enabled state can depend on another option.
+Defaults below refer to a fresh 1.1.0 configuration. Existing saved values are retained. A control's enabled state can depend on another option.
 
 ## Categories
 
@@ -19,7 +19,10 @@ Defaults below refer to a fresh 1.0.0 configuration. Existing saved values are r
 
 | Control | Meaning |
 | --- | --- |
-| Installed version / Check for updates | Check the project's published release information; the check does not install an update |
+| Installed version / Check for updates | Check the project's published release information; automatic installation is controlled separately |
+| Download and install updates automatically | Off by default; installed NSIS/MSIX copies only; save with Apply or OK |
+| Dock display language | Experimental 22-language selection; apply and restart |
+| View release notes / Open configuration folder | Open release information or the per-user settings folder |
 | Show tray icon / Tray icon style | Show a tray entry and choose Default, Monochrome, or Accent colour |
 | Toggle dock visibility with a single click | Change the tray's single-click behavior; double-click opens Settings in toggle mode |
 | Run at startup | Register or remove the current user's sign-in task; off by default |
@@ -89,16 +92,15 @@ Window grouping, combination, and multi-window click behavior are covered in [Wi
 
 | Control | Behavior |
 | --- | --- |
+| Animations | Windows default (default), Enabled, or Disabled |
 | Animate dock on startup | Slide in when startup begins visible; on by default |
 | Gap from screen edge | -12 to 12 px |
 | Activate dock through screen-edge gap | Extend Dock interaction through a positive gap |
 | Span the full screen edge | Expand along the screen edge |
 | Span only for maximized windows or full edge coverage | Make spanning conditional |
 | Disable rounded corners while spanning | Use square corners while spanning |
-| Hide leading automatic separator | Hide the divider before the first automatic group |
-| Disable app attention animations / App attention animation | Disable attention effects or choose Blink/Bounce |
+| Disable app attention animations / App attention animation | Disable attention effects or choose Bounce/Blink/Pulse; enabled with Bounce by default |
 | Animate folder flyout closing | Optional Grid/List closing animation; off by default |
-| Hide Windows taskbar | Save, adjust, hide, and later restore the Windows taskbar |
 
 ## Exclusions
 
@@ -116,6 +118,9 @@ Read [Visibility and fullscreen](https://github.com/Asteski/WinMac-Dock/wiki/Vis
 
 | Control | Choices or range |
 | --- | --- |
+| Dock and flyout shadows | Independently controlled; both on by default |
+| Hide leading automatic separator | Hide the divider before the first automatic group |
+| Hide Windows taskbar | Save, adjust, hide, and later restore the Windows taskbar |
 | Enable magnification | Per display; unavailable when animations are disabled |
 | Hover magnification | 0-100% |
 | Magnification span | 1-9, using the available slider steps |
@@ -124,12 +129,16 @@ Read [Visibility and fullscreen](https://github.com/Asteski/WinMac-Dock/wiki/Vis
 | Click animation duration | 50-2000 ms |
 | Launch and attention bounce duration | 100-2000 ms |
 | Automatic hide delay | 0-5000 ms |
-| Follow Windows animation settings / Disable animations | Respect the system preference or disable Dock animations |
 | Hold Shift to drag items outside the dock | Require Shift for normal drag-out removal; Alt is used when positions are locked |
-| Automatic item order | Order automatic groups and running windows after pinned items |
-| Show menu icons | Show glyphs in supported Dock menus |
+| Items order | Order automatic groups, running windows, and Recycle Bin after pinned items |
+| Mouse scroll wheel action | None, Cycle app windows, Change app volume (default), Change global volume, Switch virtual desktop, Change monitor brightness |
+| Use wheel action with Ctrl or Alt when Dock needs to be scrolled | On by default; under Mouse actions |
+| Use Explorer's delete confirmation dialogue | Under Items; follows Windows and does not enable confirmations disabled there |
+| Show icons in menus | Show glyphs in supported Dock menus |
 | Show Dock settings in item context menus | Include Settings access in item menus; see the related Alt + right-click description |
 
 ## Dock items
 
 Modules, Folders, and Applications expose options relevant to each item rather than every global setting. Folder layouts, light/dark icons, Recycle Bin sounds, download and capture pinning, and application-specific command groups are documented in [Folders and automatic items](https://github.com/Asteski/WinMac-Dock/wiki/Folders-and-Automatic-Items) and [Modules and applications](https://github.com/Asteski/WinMac-Dock/wiki/Modules-and-Applications).
+
+File Explorer's **Show recent files** and **Show recent folders** default to on, with maximums of five each. Newly pinned files use thumbnails by default; file Properties calls this **Show as a thumbnail**. Application, folder, and module preferences can survive repinning, but file display preferences are not restored after unpinning.

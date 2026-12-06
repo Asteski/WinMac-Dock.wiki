@@ -40,7 +40,7 @@ Supported command groups can be placed in the **Main menu**, in a **Submenu**, o
 
 | Application | Configurable groups or integration |
 | --- | --- |
-| File Explorer | Recent locations, pinned locations, connected-drive pinning, and an existing-window new-tab action where supported |
+| File Explorer | Recent files and folders, pinned locations, connected-drive pinning, and an existing-window new-tab action where supported |
 | Microsoft Edge | Favorites, Workspaces, and Profiles |
 | Xbox | Categories and Games; game discovery also includes supported Steam, EA, and Battle.net installations |
 | Windows Terminal | Profiles |
@@ -50,3 +50,7 @@ Supported command groups can be placed in the **Main menu**, in a **Submenu**, o
 These integrations do not install the associated applications or games. A missing favorite, profile, or game can reflect that app's local configuration or an unavailable installation.
 
 The **Run as administrator** option is available for supported launch targets. An elevated Dock can also expose **Run as a user** for supported application launches. See [Keyboard and mouse](https://github.com/Asteski/WinMac-Dock/wiki/Keyboard-and-Mouse) for normal click behavior.
+
+## File Explorer recent items
+
+**Show recent files** and **Show recent folders** are independent options. Both are enabled by default, with maximums of **5 files** and **5 folders**. Existing saved choices are retained when upgrading.

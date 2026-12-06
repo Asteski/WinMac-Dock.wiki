@@ -2,7 +2,7 @@
 
 Right-click the Dock background and choose **Dock settings**, use the tray icon menu, or launch `WinMac.Dock.exe` again. A second launch opens Settings or brings its existing window forward.
 
-Press **Ctrl+F** in Settings to search. Selecting a result takes you to its control and expands the relevant group. The navigation pane can collapse to icons when the window is narrow.
+Press **Ctrl+F** in Settings to search. Selecting a result takes you to its control and expands the relevant group, and briefly highlights the setting. The navigation pane can collapse to icons when the window is narrow.
 
 Most settings preview immediately. **Apply** saves the current changes and keeps Settings open. **OK** saves and closes. **Cancel** restores the last applied preferences. Settings explicitly described as startup or restart options take effect at that time.
 
@@ -19,7 +19,7 @@ If dragging from Explorer does nothing, check whether the Dock is running as adm
 
 ## First-launch behavior
 
-These are fresh-install defaults for 1.0.0, not a promise that an existing configuration will be reset:
+These are fresh-install defaults for 1.1.0, not a promise that an existing configuration will be reset:
 
 | Setting | Default |
 | --- | --- |
@@ -30,6 +30,12 @@ These are fresh-install defaults for 1.0.0, not a promise that an existing confi
 | Combine pinned icons with running applications | On |
 | Activation shortcut | Ctrl+Alt+D, enabled |
 | Run at startup | Off |
+| Automatic update installation | Off; available for installed NSIS/MSIX copies |
+| Mouse scroll wheel action | Change app volume |
+| Ctrl/Alt wheel-action override when scrolling is needed | On |
+| App attention animations | Enabled, Bounce |
+| Show recent files / folders | Both on, five each |
+| Animations | Windows default |
 | Show Dock in Task View | Off |
 | Allow Dock above all fullscreen applications | Off |
 | Both immediate fullscreen hide options | On |

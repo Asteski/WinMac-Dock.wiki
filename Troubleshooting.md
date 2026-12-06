@@ -82,3 +82,17 @@ Open an [issue](https://github.com/Asteski/WinMac-Dock/issues) with:
 - A screenshot or short recording, plus relevant log lines.
 
 Review logs and settings before posting: they can contain local paths, application names, and window titles. A minimal reproduction is often more useful than a complete personal settings file.
+
+## Delete confirmation does not appear
+
+**Use Explorer's delete confirmation dialogue** follows Windows. If deletion confirmation is disabled in Windows, enabling the Dock option does not turn it back on. Check Windows' Recycle Bin properties. Confirmation when emptying the bin is configured separately.
+
+## Automatic updates do not install
+
+Automatic installation requires an installed NSIS or MSIX copy of 1.1.0 or later and the automatic-update option saved with **Apply** or **OK**. Portable copies and version 1.0.0 require manual updates. Close Settings and item editors so a downloaded update can proceed. All-users installations may need administrator confirmation.
+
+Check the Dock log for download, verification, or installer failures. Use a matching package from Releases if a manual update is needed.
+
+## A translation is incorrect
+
+Language selection is experimental. Switch **General > Language > Dock display language**, apply, and restart to use another language. When reporting a translation issue, include the selected language and the affected setting.

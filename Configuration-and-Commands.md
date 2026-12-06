@@ -67,3 +67,11 @@ With the Dock closed, rename `settings.json` to a filename you can recognize, th
 Do not remove taskbar recovery data merely to reset appearance. If Windows taskbar hiding is active, disable it or exit normally first so the saved taskbar state can be restored.
 
 Prefer the Settings UI to editing JSON. If you edit manually, keep a backup and close the Dock first; it can otherwise save over your changes. Labels and JSON property names do not always match.
+
+## Language and upgrades
+
+Choose **Dock display language** under **General > Language**, apply the change, and restart the Dock. The 22-language selection matches PowerToys. Translations are experimental and may be incomplete or inaccurate.
+
+Version 1.1.0 can read settings saved by 1.0.0. Saved choices are preserved and missing options receive defaults. Keep a backup before downgrading: a 1.1.0 configuration can contain values that 1.0.0 does not recognize.
+
+**View release notes** sits beside **Open configuration folder** on the General page. See [Installation](https://github.com/Asteski/WinMac-Dock/wiki/Installation#automatic-updates-in-110) for installer and portable update behavior.

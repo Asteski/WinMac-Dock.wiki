@@ -53,13 +53,13 @@ These commands apply to **NSIS**, not MSIX. Run them from the download folder an
 
 ```powershell
 # Current-user installation, followed by launch.
-& '.\WinMac-Dock-1.0.0-x64-Setup.exe' /S /RUN
+& '.\WinMac-Dock-1.1.0-x64-Setup.exe' /S /RUN
 
 # All-user installation; run with administrator permission.
-& '.\WinMac-Dock-1.0.0-x64-Setup.exe' /S /Machine
+& '.\WinMac-Dock-1.1.0-x64-Setup.exe' /S /Machine
 
 # Show the supported installer options.
-& '.\WinMac-Dock-1.0.0-x64-Setup.exe' /HELP
+& '.\WinMac-Dock-1.1.0-x64-Setup.exe' /HELP
 
 # Keep configuration and the startup task during silent uninstall.
 & "$env:LOCALAPPDATA\WinMac\Dock\Uninstall.exe" /S /KEEP
@@ -68,3 +68,13 @@ These commands apply to **NSIS**, not MSIX. Run them from the download folder an
 The last example uses the default current-user installation path. Use the actual installed `Uninstall.exe` for a different scope or folder. Both Setup and the uninstaller also support `/?`.
 
 By default, silent uninstall removes accessible user settings and their startup task. `/KEEP` retains both. Interactive uninstall lets you choose configuration retention.
+
+## Automatic updates in 1.1.0
+
+Installed NSIS and MSIX copies support **Download and install updates automatically** in **General > Version & updates**. It is off by default. Enable it and select **Apply** or **OK** to save the preference.
+
+The Dock checks for a newer release matching its installation format and architecture, verifies the downloaded package, and waits until Settings and item editors are closed and the Dock is idle before handing installation to a helper. The Dock closes for installation and restarts afterward. All-users NSIS installations may show an administrator prompt; MSIX updates still require a trusted package signature.
+
+Portable copies support update checking only: replace their complete application files manually while the Dock is closed. **Check for updates** checks release availability; **View release notes** opens the releases page.
+
+Version 1.0.0 cannot automatically install an update. Install 1.1.0 manually first. Version 1.1.0 reads 1.0.0 settings and keeps saved choices; missing new settings receive defaults. Back up your settings before downgrading, because older versions may not understand new settings values.

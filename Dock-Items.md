@@ -25,11 +25,11 @@ Right-click an item and open **Properties**. Ordinary shortcuts expose target, a
 
 An application identity identifies a registered app; it is not a window title. Retain it for packaged apps or browser-installed apps so their pins reopen the correct application.
 
-**Settings > Dock items** offers separate pages for Modules, Folders, and Applications. Modules and supported system components can have saved preferences even while unpinned. Recognized item preferences are remembered when you unpin and re-pin them.
+**Settings > Dock items** offers separate pages for Modules, Folders, and Applications. Modules and supported system components can have saved preferences even while unpinned. Application, folder, and module preferences are remembered when you unpin and re-pin them. File preferences are not restored on repinning: newly pinned files use thumbnails by default. Change **Show as a thumbnail** in file Properties to choose the display for the current pin.
 
 ## Icons
 
-Choose a default/light icon and an optional dark icon. Supported choices include image files, SVG artwork, and embedded icons from EXE or DLL files. Browsing an EXE or DLL can open the embedded-icon chooser.
+Choose a default/light icon and an optional dark icon. Link the icons to use the same artwork in both themes. Supported choices include image files, SVG artwork, and embedded icons from EXE or DLL files. Browsing an EXE or DLL can open the embedded-icon chooser.
 
 Custom icon files must remain accessible. If a target disappears, correct its path in Properties or re-pin it from its new location. See [Troubleshooting](https://github.com/Asteski/WinMac-Dock/wiki/Troubleshooting) for missing artwork.
 
@@ -44,3 +44,12 @@ Custom icon files must remain accessible. If a target disappears, correct its pa
 Use a spacer's context menu to expand it or add another beside it. Directions adapt to horizontal or vertical Dock placement.
 
 Separators cannot stack or occupy either end of the Dock. If removing an end pin leaves a separator at the edge, that separator is removed too. Automatic item groups have their own divider behavior; **Hide leading automatic separator** controls the divider before the first automatic group.
+
+## Copy file content or images
+
+For manually pinned supported images and text files, open the item's **Options** submenu:
+
+- **Copy image** copies image content for pasting into an app that accepts images.
+- **Copy file content** copies text from formats such as TXT, Markdown, JSON, and common source-code files.
+
+The ordinary **Copy** command still copies the file itself. Video-content copying is not supported. Automatically pinned screenshots expose **Copy image** directly below **Copy**. Content copying is limited to supported files up to 32 MB.

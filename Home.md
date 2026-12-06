@@ -30,4 +30,4 @@ Download published packages from [Releases](https://github.com/Asteski/WinMac-Do
 
 Windhawk is optional for normal Dock use. Showing the Dock inside Task View requires the separate Task View Bridge mod.
 
-This guide covers **version 1.0.0**. Older releases can have different settings and behavior.
+This guide covers **version 1.1.0**. Older releases can have different settings and behavior.

@@ -4,6 +4,7 @@ Pin a folder, open its Properties, and choose **Show content as**. Folder settin
 
 | View | Use it for |
 | --- | --- |
+| Fan | A fan-shaped arrangement of folder contents |
 | Grid | A visual collection of icons or thumbnails |
 | List | Compact names and icons |
 | Menu | A native menu-style folder listing |
@@ -41,10 +42,16 @@ Capture pinning follows files saved to those folders. A capture copied only to t
 
 File Explorer's Dock Properties can **Automatically pin connected USB drives and memory cards**. Automatically added drive items are removed when disconnected. Manually pinned drive items are kept.
 
-A drive's folder view can use Grid, List, or Menu. Disk items use **Open disk** rather than **Open folder**. Use the available eject command for removable media before physically disconnecting it.
+A drive's folder view can use Fan, Grid, List, or Menu. Disk items use **Open disk** rather than **Open folder**. Use the available eject command for removable media before physically disconnecting it.
 
-## Automatic item order
+## Items order
 
-Use **Automatic item order** in Advanced to arrange external drives, downloads, screenshots, recordings, and unpinned windows after pinned items. This controls the automatic groups' order; it does not rearrange every individual manual pin.
+Use **Items order** in Advanced to arrange external drives, downloads, screenshots, recordings, unpinned windows, and Recycle Bin after pinned items. This controls the automatic groups' order; it does not rearrange every individual manual pin.
 
 If an automatic item seems missing, check its pin limit, unpin-after-opening option, the source folder or drive connection, and [fullscreen background behavior](https://github.com/Asteski/WinMac-Dock/wiki/Visibility-and-Fullscreen).
+
+## Copying and deleting files
+
+Automatically pinned screenshots offer **Copy image** below **Copy**. For manually pinned images or text files, use **Copy image** or **Copy file content** in **Options**. Video files retain ordinary file copying; copying video content is not supported.
+
+**Use Explorer's delete confirmation dialogue**, under **Advanced > Items**, follows Explorer's confirmation preference when deleting files from folder views. Enabling it in the Dock does not restore prompts disabled in Windows. Recycle Bin's emptying confirmation is a separate option.

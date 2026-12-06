@@ -46,3 +46,11 @@ The tray icon can use Default, Monochrome, or Accent colour artwork. Keep it ena
 **Show Dock settings in item context menus** adds access to Dock settings from item menus. The UI also describes the **Alt + right-click** gesture for showing Exit in the Dock menu when this option is enabled.
 
 Menus are context-sensitive: running windows, folders, removable drives, modules, and supported system applications do not all expose the same commands.
+
+## Scroll wheel actions
+
+Under **Advanced > Mouse actions**, **Mouse scroll wheel action** offers None, Cycle app windows, Change app volume, Change global volume, Switch virtual desktop, and Change monitor brightness. The default is **Change app volume**. An action depends on the item or hardware supporting it.
+
+When the Dock needs scrolling to reach its items, ordinary wheel input scrolls the Dock. **Use wheel action with Ctrl or Alt when Dock needs to be scrolled** lets you hold either modifier to invoke the selected action instead; this option is on by default.
+
+**Show icons in menus**, under Advanced, controls glyphs in supported Dock menus.

@@ -1,4 +1,4 @@
-These instructions describe the 1.0.0 source tree. Use the source revision matching the release you intend to build. A prebuilt release ZIP is not a source checkout.
+These instructions describe the 1.1.0 source tree. Use the source revision matching the release you intend to build. A prebuilt release ZIP is not a source checkout.
 
 ## Prerequisites
 
@@ -75,3 +75,5 @@ A `.cer` file contains the public certificate and cannot sign a package. A devel
 The defaults JSON under `src/WinMac.Dock.Core/Defaults` is an embedded build input, not a disposable user settings file. Keep it with the source.
 
 Automated tests do not replace live checks of fullscreen transitions, window capture, mixed-DPI layouts, Windows taskbar restoration, and installation behavior.
+
+Language catalogs are stored in `src/WinMac.Dock.Core/Strings/<language>.json`. Preserve translation keys when editing values. The language feature is experimental. Third-party notices, including the PowerToys MIT license used by the settings-search highlight, are included in published packages.
